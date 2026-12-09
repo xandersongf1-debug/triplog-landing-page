@@ -3,10 +3,10 @@
   <head>
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <!-- Em vez de usar 6.0.0-alpha.2, use uma versão estável do Bootstrap 5 -->
     <link
-      href="https://cdn.jsdelivr.net/npm/bootstrap@6.0.0-alpha.2/dist/css/bootstrap.min.css"
       rel="stylesheet"
-      integrity="sha384-MKn5NWVBEuQXJE7TSKSgPUmMiSCmVTfCsR+VSSeQpHnoyJQZZFn/kBn+Ht5jZDPQ"
+      href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.9/dist/css/bootstrap.min.css"
       crossorigin="anonymous"
     />
     <link rel="preconnect" href="https://fonts.googleapis.com" />
@@ -30,51 +30,53 @@
   </head>
   <body>
     <header>
-      <img src="../logtur (2).svg" alt="logtur" class="imgLogo" />
-      <ul>
-        <li><a href="#" class="headLink aH">Destinos</a></li>
-        <li><a href="#" class="headLink aH">Pacotes</a></li>
-        <li><a href="#" class="headLink aH">Informações</a></li>
-        <li><a href="#" class="headLink aH">Blog</a></li>
-      </ul>
+      <img src="./logtur (2).svg" alt="logtur" class="imgLogo" />
+      <nav>
+        <ul>
+          <li><a href="#" class="headLink aH">Destinos</a></li>
+          <li><a href="#" class="headLink aH">Pacotes</a></li>
+          <li><a href="#" class="headLink aH">Informações</a></li>
+          <li><a href="#" class="headLink aH">Blog</a></li>
+        </ul>
+      </nav>
 
       <div class="div-social">
-        <a href="#" aria-label="Fale conosco pelo Whatsapp" class="headLink">
-           <i class="bi bi-whatsapp" aria-hidden="true" ></i>
+        <a
+          href="https://api.whatsapp.com/send/?phone=5599992097882&text&type=phone_number&app_absent=0"
+          aria-label="Fale conosco pelo Whatsapp"
+          class="headLink"
+        >
+          <i class="bi bi-whatsapp" aria-hidden="true"></i>
         </a>
         <a href="" aria-label="Siga a TripLog no Instagram" class="headLink">
-             <i class="bi bi-instagram" aria-hidden="true"></i>
+          <i class="bi bi-instagram" aria-hidden="true"></i>
         </a>
         <a href="#" aria-label="Siga a TripLog no Threads" class="headLink">
           <i class="bi bi-threads" aria-hidden="true"></i>
         </a>
         <a href="#" aria-label="Siga a TripLog no Facebook" class="headLink">
-           <i class="bi bi-facebook" aria-hidden="true"></i>
+          <i class="bi bi-facebook" aria-hidden="true"></i>
         </a>
-
       </div>
     </header>
     <main>
       <section>
-        <h1>Voce escolhe o destino.<br />Nós te conduzimos</h1>
+        <h1>Você escolhe o destino.<br />A gente te leva.</h1>
         <h2>Mais de 300 destinos à sua escolha.</h2>
-
-        <div class="info"  >
+        <a href="#" class="infoBtn">Saiba mais</a>
+        <div class="info">
           <span id="spanGrow">Arco do Triunfo.Paris,França</span>
           <p id="pGrow" class="grow-text">
-            O Arco do Triunfo é um monumento construído em comemoração às
+            O Arco do Trinfo é um monumento construído em comemoração às
             vitórias militares de Napoleão Bonaparte.
           </p>
-        </div>
-          
         </div>
       </section>
     </main>
     <script src="script.js"></script>
     <script
-      type="module"
-      src="https://cdn.jsdelivr.net/npm/bootstrap@6.0.0-alpha.2/dist/js/bootstrap.bundle.min.js"
-      integrity="sha384-+PW0IDVGGwmpaBQvcXY+W0BcpHpITFB3dSfSoGvDdHtLbrLpSbpGcvtQRM/BJpz+"
+      src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.9/dist/js/bootstrap.bundle.min.js"
+      integrity="sha384-WyOxWvTyr1QaMPfiPJSv76iReVthorl5uWlFtZPyK0IEB0hGzo9y5Bp9mYanr8Bu"
       crossorigin="anonymous"
     ></script>
   </body>

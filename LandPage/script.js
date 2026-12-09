@@ -21,20 +21,20 @@ const slides = [
     },
 
   {
-    image: '../atenas.png',
+    image: './atenas.png',
     title: "Acópole-Atenas,Grécia",
-    description: "É a mais conhecida e importante acrópole grega. É uma colina rochosa de topo plano que se ergue a cerca de 165 metros acima do nível da cidade, em Atenas, capital da Grécia. Também é conhecida como Cecropia em homenagem ao lendário homem-cobra, C"
+    description: "É a mais conhecida e importante acrópole grega. É uma colina rochosa de topo plano que se ergue a cerca de 165 metros acima do nível da capital da Grécia."
   },
   {
-    image: '../berlim.png',
+    image: './berlim.png',
     title: "Portão de Brandenburgo-Berlim Alemanha",
-    description: "O Portão de Brandemburgo é um monumento neoclássico do século XVIII localizado em Berlim. Um dos marcos mais conhecidos da Alemanha, foi erguido no local de um antigo portão que marcava o início da estrada de Berlim a Brandenburg an der Havel, antiga capital do Margraviato de Brandemburgo."
+    description: "O Portão de Brandemburgo é um monumento do sec. XVIII localizado em Berlim. Foi erguido no local que marcava o início da estrada de Berlim a Brandemburgo."
 
   },
   {
-    image: '../roma.png',
+    image: './roma.png',
     title: "Coliseu, Roma-Itália",
-    description: "Coliseu, também conhecido como Anfiteatro Flaviano, é um anfiteatro oval localizado no centro da cidade de Roma, capital da Itália. Construído com tijolos revestidos de argamassa e areia, e originalmente cobertos com travertino é o maior anfiteatro já construído e está situado a leste do Fórum Romano."
+    description: "Coliseu, também conhecido como Anfiteatro Flaviano, é um anfiteatro oval localizado no centro da cidade de Roma, capital da Itália."
   }
 ]
 

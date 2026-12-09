@@ -19,13 +19,15 @@ header{
   min-height: 100px;
   display: flex;
   align-items: center;
-  justify-content:space-around;
+  justify-content:flex-start;
+  gap: 50px;
   border-bottom: 1px solid white;
 }
 
 .imgLogo{
   width: 190px;
   height: 90px;
+  margin-left: 40px;
 }
 
 .headLink {
@@ -43,18 +45,21 @@ header{
   color: white;
 }
 
-
+nav {
+    width: 40%;
+    border-right: 1px solid white;
+    margin-left: 30px;
+}
 
 ul{
-  width: 40%;
+  width: inherit;
   display: flex;
-  border-right: 1px solid white;
-  margin-left: 50px;
+  margin-left: 20px;
   
 }
 
 li{
-  padding: 10px;
+  padding: 0px 0;
   list-style: none;
   margin: 0 20px;
   font-family: "Montserrat", sans-serif;
@@ -78,8 +83,26 @@ h2{
   margin-top: 20px;
 }
 
+.infoBtn {
+  width: 300px;
+  height: 40px;
+  padding: 10px;
+  display: inline-block;
+  margin-left: 110px;
+  margin-top: 20px;
+  background-color: rgb(85, 84, 84);
+  color: white;
+  text-decoration: none;
+  text-align: center;
+  border-radius: 10px;
+  box-shadow: rgba(25, 25, 25, 0.04) 0 0 1px 0, rgba(0, 0, 0, 0.1) 0 3px 4px 0;
+}
 .div-social{
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
   width: 15%;
+  margin: 0;
  
 }
 
@@ -99,9 +122,8 @@ h2{
 
   span{
     color: white;
-    border-bottom: 1px solid white;
     padding-bottom: 5px;
-    margin-top: 30px;
+    margin-top: 10px;
     font-size: 20px;
     font-weight: 500;
   }

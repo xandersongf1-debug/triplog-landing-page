@@ -9,6 +9,7 @@
       href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.9/dist/css/bootstrap.min.css"
       crossorigin="anonymous"
     />
+    <link rel="icon" href="./logtur (2).svg" type="image/svg+xml" />
     <link rel="preconnect" href="https://fonts.googleapis.com" />
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
     <link
@@ -25,21 +26,28 @@
       href="https://fonts.googleapis.com/css2?family=Montserrat:ital,wght@0,100..900;1,100..900&family=Roboto:ital,wght@0,100..900;1,100..900&family=Tenor+Sans&display=swap"
       rel="stylesheet"
     />
-    <link rel="stylesheet" href="style.css" />
+    <link rel="stylesheet" href="../tripLog.css" />
     <title>TripLog</title>
   </head>
   <body>
     <header>
-      <img src="./logtur (2).svg" alt="logtur" class="imgLogo" />
-      <nav>
-        <ul>
-          <li><a href="#" class="headLink aH">Destinos</a></li>
-          <li><a href="#" class="headLink aH">Pacotes</a></li>
-          <li><a href="#" class="headLink aH">Informações</a></li>
-          <li><a href="#" class="headLink aH">Blog</a></li>
-        </ul>
-      </nav>
-
+      <div class="headerLine1">
+        <div class="imgBox">
+          <img src="./logtur (2).svg" alt="logtur" class="imgLogo" />
+        </div>
+        <div class="boxIcons">
+          <i class="bi bi-search a"></i>
+          <i class="bi bi-list b"></i>
+        </div>
+        <nav>
+          <ul>
+            <li class="headLink"><a href="#" class="aH">Destinos</a></li>
+            <li class="headLink"><a href="#" class="aH">Pacotes</a></li>
+            <li class="headLink"><a href="#" class="aH">Informações</a></li>
+            <li class="headLink"><a href="#" class="aH">Blog</a></li>
+          </ul>
+        </nav>
+      </div>
       <div class="div-social">
         <a
           href="https://api.whatsapp.com/send/?phone=5599992097882&text&type=phone_number&app_absent=0"
@@ -61,15 +69,19 @@
     </header>
     <main>
       <section>
-        <h1>Você escolhe o destino.<br />A gente te leva.</h1>
-        <h2>Mais de 300 destinos à sua escolha.</h2>
-        <a href="#" class="infoBtn">Saiba mais</a>
+        <div class="titleBox">
+          <h1>Você escolhe o destino.<br />A gente te leva.</h1>
+          <h2>Mais de 300 destinos à sua escolha.</h2>
+          <div class="fatherInfo">
+            <a href="#" class="infoBtn">
+              <i class="bi bi-luggage"></i>
+              <span class="destiny">Destinos</span></a
+            >
+          </div>
+        </div>
         <div class="info">
-          <span id="spanGrow">Arco do Triunfo.Paris,França</span>
-          <p id="pGrow" class="grow-text">
-            O Arco do Trinfo é um monumento construído em comemoração às
-            vitórias militares de Napoleão Bonaparte.
-          </p>
+          <span id="spanGrow"></span>
+          <p id="pGrow" class="grow-text"></p>
         </div>
       </section>
     </main>

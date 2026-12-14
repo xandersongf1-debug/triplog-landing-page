@@ -16,25 +16,25 @@ const slides = [
     {
     image: "./paris.png", // ou o caminho da sua imagem inicial padrão
     title: "Arco do Triunfo. <br />Paris, França",
-    description:"O Arco do Triunfo é um monumento construído em comemoração às vitórias militares de Napoleão Bonaparte."
+    description:"Conheça o charme da cidade luz e seus encantos."
 
     },
 
   {
     image: './atenas.png',
-    title: "Acópole-Atenas,Grécia",
-    description: "É a mais conhecida e importante acrópole grega. É uma colina rochosa de topo plano que se ergue a cerca de 165 metros acima do nível da capital da Grécia."
+    title: "Acrópole-Atenas,Grécia",
+    description: "Atenas é considerada o berço da civilização moderna."
   },
   {
     image: './berlim.png',
     title: "Portão de Brandenburgo-Berlim Alemanha",
-    description: "O Portão de Brandemburgo é um monumento do sec. XVIII localizado em Berlim. Foi erguido no local que marcava o início da estrada de Berlim a Brandemburgo."
+    description: "Berlim é a capital da Alemanha e a sétima cidade mais populosa da Eurpopa."
 
   },
   {
     image: './roma.png',
     title: "Coliseu, Roma-Itália",
-    description: "Coliseu, também conhecido como Anfiteatro Flaviano, é um anfiteatro oval localizado no centro da cidade de Roma, capital da Itália."
+    description: "História, sabores e paixão nas ruas da capital italiana."
   }
 ]
 
